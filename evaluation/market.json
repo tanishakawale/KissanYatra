@@ -1,0 +1,769 @@
+{
+  "as_of": "2026-04-20",
+  "series": [
+    {
+      "series": [
+        "Cucumbar (Kheera)",
+        "Pune",
+        "Pune (Manjri) APMC",
+        "Other",
+        "Local"
+      ],
+      "count": 51,
+      "last_date": "2026-04-17",
+      "selected": "Last reported price",
+      "calibrated_steps": 0,
+      "scores": {
+        "Last reported price": {
+          "mae": 246.43,
+          "rmse": 330.04,
+          "pairs": 28
+        },
+        "Recent median": {
+          "mae": 221.43,
+          "rmse": 301.19,
+          "pairs": 28
+        },
+        "Damped trend": {
+          "mae": 263.01,
+          "rmse": 333.4,
+          "pairs": 28
+        }
+      },
+      "held_out": [
+        {
+          "origin": "2026-03-14",
+          "date": "2026-03-23",
+          "actual": 1500.0,
+          "predicted": 1600.0
+        },
+        {
+          "origin": "2026-03-15",
+          "date": "2026-03-23",
+          "actual": 1500.0,
+          "predicted": 1800.0
+        },
+        {
+          "origin": "2026-03-15",
+          "date": "2026-03-25",
+          "actual": 1500.0,
+          "predicted": 1800.0
+        },
+        {
+          "origin": "2026-03-23",
+          "date": "2026-03-29",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-23",
+          "date": "2026-03-30",
+          "actual": 2000.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-23",
+          "date": "2026-03-31",
+          "actual": 1000.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-23",
+          "date": "2026-04-01",
+          "actual": 1200.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-23",
+          "date": "2026-04-02",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-03-29",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-03-30",
+          "actual": 2000.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-03-31",
+          "actual": 1000.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-04-01",
+          "actual": 1200.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-04-02",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-25",
+          "date": "2026-04-03",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-02",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-03",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-05",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-03-30",
+          "date": "2026-04-03",
+          "actual": 1500.0,
+          "predicted": 2000.0
+        },
+        {
+          "origin": "2026-03-30",
+          "date": "2026-04-05",
+          "actual": 1500.0,
+          "predicted": 2000.0
+        },
+        {
+          "origin": "2026-03-30",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 2000.0
+        },
+        {
+          "origin": "2026-03-31",
+          "date": "2026-04-05",
+          "actual": 1500.0,
+          "predicted": 1000.0
+        },
+        {
+          "origin": "2026-03-31",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 1000.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-05",
+          "actual": 1500.0,
+          "predicted": 1200.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 1200.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-04-03",
+          "date": "2026-04-07",
+          "actual": 1500.0,
+          "predicted": 1500.0
+        },
+        {
+          "origin": "2026-04-07",
+          "date": "2026-04-17",
+          "actual": 2000.0,
+          "predicted": 1500.0
+        }
+      ]
+    },
+    {
+      "series": [
+        "Bottle gourd",
+        "Raigad",
+        "Panvel APMC",
+        "Other",
+        "Local"
+      ],
+      "count": 49,
+      "last_date": "2026-04-19",
+      "selected": "Recent median",
+      "calibrated_steps": 1,
+      "scores": {
+        "Last reported price": {
+          "mae": 658.33,
+          "rmse": 791.89,
+          "pairs": 30
+        },
+        "Recent median": {
+          "mae": 704.17,
+          "rmse": 865.72,
+          "pairs": 30
+        },
+        "Damped trend": {
+          "mae": 683.43,
+          "rmse": 800.38,
+          "pairs": 30
+        }
+      },
+      "held_out": [
+        {
+          "origin": "2026-03-25",
+          "date": "2026-04-02",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-04-02",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-04-03",
+          "actual": 2250.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-02",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-03",
+          "actual": 2250.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-04",
+          "actual": 1750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-05",
+          "actual": 3500.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-03",
+          "actual": 2250.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-04",
+          "actual": 1750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-05",
+          "actual": 3500.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-07",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-01",
+          "date": "2026-04-08",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-04",
+          "actual": 1750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-05",
+          "actual": 3500.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-07",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-08",
+          "actual": 2750.0,
+          "predicted": 3500.0
+        },
+        {
+          "origin": "2026-04-03",
+          "date": "2026-04-05",
+          "actual": 3500.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-03",
+          "date": "2026-04-07",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-03",
+          "date": "2026-04-08",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-04",
+          "date": "2026-04-07",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-04",
+          "date": "2026-04-08",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-05",
+          "date": "2026-04-07",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-05",
+          "date": "2026-04-08",
+          "actual": 2750.0,
+          "predicted": 3125.0
+        },
+        {
+          "origin": "2026-04-07",
+          "date": "2026-04-15",
+          "actual": 3500.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-08",
+          "date": "2026-04-15",
+          "actual": 3500.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-08",
+          "date": "2026-04-16",
+          "actual": 3500.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-18",
+          "actual": 2750.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-19",
+          "actual": 3750.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-16",
+          "date": "2026-04-18",
+          "actual": 2750.0,
+          "predicted": 2750.0
+        },
+        {
+          "origin": "2026-04-16",
+          "date": "2026-04-19",
+          "actual": 3750.0,
+          "predicted": 2750.0
+        }
+      ]
+    },
+    {
+      "series": [
+        "Rice",
+        "Raigad",
+        "Alibagh APMC",
+        "Other",
+        "Local"
+      ],
+      "count": 49,
+      "last_date": "2026-04-20",
+      "selected": "Last reported price",
+      "calibrated_steps": 1,
+      "scores": {
+        "Last reported price": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "pairs": 28
+        },
+        "Recent median": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "pairs": 28
+        },
+        "Damped trend": {
+          "mae": 0.0,
+          "rmse": 0.0,
+          "pairs": 28
+        }
+      },
+      "held_out": [
+        {
+          "origin": "2026-03-26",
+          "date": "2026-04-02",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-02",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-04",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-02",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-04",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-05",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-04",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-05",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-02",
+          "date": "2026-04-06",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-04",
+          "date": "2026-04-05",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-04",
+          "date": "2026-04-06",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-05",
+          "date": "2026-04-06",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-06",
+          "date": "2026-04-13",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-13",
+          "date": "2026-04-15",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-13",
+          "date": "2026-04-17",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-13",
+          "date": "2026-04-18",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-13",
+          "date": "2026-04-19",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-13",
+          "date": "2026-04-20",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-17",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-18",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-19",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-15",
+          "date": "2026-04-20",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-17",
+          "date": "2026-04-18",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-17",
+          "date": "2026-04-19",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-17",
+          "date": "2026-04-20",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-18",
+          "date": "2026-04-19",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-18",
+          "date": "2026-04-20",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        },
+        {
+          "origin": "2026-04-19",
+          "date": "2026-04-20",
+          "actual": 2600.0,
+          "predicted": 2600.0
+        }
+      ]
+    },
+    {
+      "series": [
+        "Bitter gourd",
+        "Nashik",
+        "Nasik APMC",
+        "Other",
+        "Local"
+      ],
+      "count": 48,
+      "last_date": "2026-04-20",
+      "selected": "Recent median",
+      "calibrated_steps": 0,
+      "scores": {
+        "Last reported price": {
+          "mae": 758.0,
+          "rmse": 870.35,
+          "pairs": 20
+        },
+        "Recent median": {
+          "mae": 951.23,
+          "rmse": 1008.16,
+          "pairs": 20
+        },
+        "Damped trend": {
+          "mae": 721.15,
+          "rmse": 844.04,
+          "pairs": 20
+        }
+      },
+      "held_out": [
+        {
+          "origin": "2026-03-11",
+          "date": "2026-03-14",
+          "actual": 3165.0,
+          "predicted": 4167.5
+        },
+        {
+          "origin": "2026-03-11",
+          "date": "2026-03-15",
+          "actual": 2665.0,
+          "predicted": 4167.5
+        },
+        {
+          "origin": "2026-03-11",
+          "date": "2026-03-16",
+          "actual": 3250.0,
+          "predicted": 4167.5
+        },
+        {
+          "origin": "2026-03-13",
+          "date": "2026-03-14",
+          "actual": 3165.0,
+          "predicted": 4082.5
+        },
+        {
+          "origin": "2026-03-13",
+          "date": "2026-03-15",
+          "actual": 2665.0,
+          "predicted": 4082.5
+        },
+        {
+          "origin": "2026-03-13",
+          "date": "2026-03-16",
+          "actual": 3250.0,
+          "predicted": 4082.5
+        },
+        {
+          "origin": "2026-03-14",
+          "date": "2026-03-15",
+          "actual": 2665.0,
+          "predicted": 3979.0
+        },
+        {
+          "origin": "2026-03-14",
+          "date": "2026-03-16",
+          "actual": 3250.0,
+          "predicted": 3979.0
+        },
+        {
+          "origin": "2026-03-15",
+          "date": "2026-03-16",
+          "actual": 3250.0,
+          "predicted": 3854.0
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-03-27",
+          "actual": 2500.0,
+          "predicted": 3542.5
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-03-28",
+          "actual": 3000.0,
+          "predicted": 3542.5
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-03-29",
+          "actual": 2750.0,
+          "predicted": 3542.5
+        },
+        {
+          "origin": "2026-03-26",
+          "date": "2026-04-01",
+          "actual": 2085.0,
+          "predicted": 3542.5
+        },
+        {
+          "origin": "2026-03-27",
+          "date": "2026-03-28",
+          "actual": 3000.0,
+          "predicted": 3334.0
+        },
+        {
+          "origin": "2026-03-27",
+          "date": "2026-03-29",
+          "actual": 2750.0,
+          "predicted": 3334.0
+        },
+        {
+          "origin": "2026-03-27",
+          "date": "2026-04-01",
+          "actual": 2085.0,
+          "predicted": 3334.0
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-03-29",
+          "actual": 2750.0,
+          "predicted": 3331.5
+        },
+        {
+          "origin": "2026-03-28",
+          "date": "2026-04-01",
+          "actual": 2085.0,
+          "predicted": 3331.5
+        },
+        {
+          "origin": "2026-03-29",
+          "date": "2026-04-01",
+          "actual": 2085.0,
+          "predicted": 3290.0
+        },
+        {
+          "origin": "2026-04-14",
+          "date": "2026-04-20",
+          "actual": 3835.0,
+          "predicted": 3082.5
+        }
+      ]
+    }
+  ]
+}

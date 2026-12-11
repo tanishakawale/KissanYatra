@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RentEquipments</title>
+  <!-- Material Symbols & Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2302569B'><path d='M14.33 10l-2.83 2.83-1.41-1.42 4.24-4.24L18.57 11.4 14.33 15.65l-4.24-4.24 1.41-1.41L14.33 10zm-6.36 6.36l1.41-1.41 2.83 2.83L6.56 23.4l-4.24-4.24 7.07-7.07 1.41 1.41-4.24 4.24 1.41 1.41 2.83-2.83 1.41 1.41-4.24 4.24z'/></svg>">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: #f1f7f1;
+      color: #212121;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow-x: hidden;
+      user-select: none;
+    }
+
+    /* Top App Bar */
+    header.app-bar {
+      height: 56px;
+      background-color: #347c38;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header.app-bar h1 {
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: 0.2px;
+      text-align: center;
+    }
+
+    /* Main Content Area */
+    main.content-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 16px 90px;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      overflow-y: auto;
+    }
+
+    .recommendation-hero {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+      margin-bottom: 24px;
+    }
+
+    .leaf-icon-wrapper {
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .leaf-icon-svg {
+      width: 52px;
+      height: 52px;
+      fill: #43a047;
+      filter: drop-shadow(0 1px 2px rgba(67, 160, 71, 0.15));
+    }
+
+    .hero-title {
+      font-size: 25px;
+      font-weight: 600;
+      color: #1e2e1f;
+      margin-bottom: 8px;
+      letter-spacing: -0.2px;
+    }
+
+    .hero-subtitle {
+      font-size: 14.5px;
+      color: #647665;
+      font-weight: 400;
+      line-height: 1.4;
+      max-width: 600px;
+    }
+
+    /* Full-width Action Button */
+    .button-container {
+      width: 100%;
+      max-width: 1360px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .action-btn {
+      width: 100%;
+      height: 48px;
+      background-color: #347c38;
+      color: #ffffff;
+      border: none;
+      border-radius: 14px;
+      font-size: 15px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      cursor: pointer;
+      box-shadow: 0 2px 4px rgba(46, 125, 50, 0.2);
+      transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+    }
+
+    .action-btn:hover {
+      background-color: #2e6f32;
+      box-shadow: 0 4px 8px rgba(46, 125, 50, 0.25);
+    }
+
+    .action-btn:active {
+      transform: scale(0.99);
+      background-color: #275e2b;
+    }
+
+    .action-btn .material-symbols-outlined {
+      font-size: 19px;
+      font-variation-settings: 'FILL' 1;
+    }
+
+    /* Recommendations / Loading Modal / Dynamic Results Container (Interactive expansion) */
+    .results-container {
+      width: 100%;
+      max-width: 1360px;
+      margin-top: 24px;
+      display: none;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .results-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e1ebe1;
+    }
+
+    .results-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #edf4ec;
+      padding-bottom: 12px;
+    }
+
+    .results-header h3 {
+      font-size: 18px;
+      color: #1e2e1f;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .weather-badges {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      background-color: #eaf5eb;
+      color: #2d6b31;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .crops-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .crop-item {
+      border: 1px solid #e2ede2;
+      border-radius: 12px;
+      padding: 16px;
+      background: #fafdfa;
+      transition: border-color 0.2s;
+    }
+
+    .crop-item:hover {
+      border-color: #347c38;
+    }
+
+    .crop-name {
+      font-size: 16px;
+      font-weight: 600;
+      color: #2e7d32;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .crop-score {
+      font-size: 12px;
+      background: #def0df;
+      color: #236528;
+      padding: 2px 8px;
+      border-radius: 10px;
+    }
+
+    .crop-desc {
+      font-size: 13px;
+      color: #556956;
+      line-height: 1.4;
+    }
+
+    /* Bottom Navigation Bar */
+    nav.bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 74px;
+      background-color: #edf4ed;
+      border-top: 1px solid #dfe9df;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 6px 12px 10px;
+      z-index: 100;
+    }
+
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      color: #4a594b;
+      flex: 1;
+      padding: 4px 0;
+      position: relative;
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .nav-icon-container {
+      width: 58px;
+      height: 32px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+      transition: background-color 0.2s ease, width 0.2s ease;
+    }
+
+    .nav-item .material-symbols-outlined {
+      font-size: 23px;
+      color: #4a594b;
+      transition: color 0.2s ease;
+    }
+
+    .nav-item .nav-label {
+      font-size: 12px;
+      font-weight: 500;
+      color: #4a594b;
+      letter-spacing: 0.1px;
+    }
+
+    /* Active Nav Item (Material 3 pill indicator) */
+    .nav-item.active .nav-icon-container {
+      background-color: #cfe7cf;
+    }
+
+    .nav-item.active .material-symbols-outlined {
+      color: #17421a;
+      font-variation-settings: 'FILL' 1;
+    }
+
+    .nav-item.active .nav-label {
+      color: #17421a;
+      font-weight: 600;
+    }
+
+    /* Custom Tractor SVG Icon for Explore */
+    .tractor-icon {
+      width: 24px;
+      height: 24px;
+      fill: #4a594b;
+    }
+
+    .nav-item.active .tractor-icon {
+      fill: #17421a;
+    }
+
+    /* Loading Spinner */
+    .spinner {
+      width: 18px;
+      height: 18px;
+      border: 2.5px solid rgba(255, 255, 255, 0.4);
+      border-radius: 50%;
+      border-top-color: #fff;
+      animation: spin 0.8s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 600px) {
+      .hero-title {
+        font-size: 22px;
+      }
+      .hero-subtitle {
+        font-size: 13.5px;
+      }
+      nav.bottom-nav {
+        padding: 4px 4px 8px;
+      }
+      .nav-label {
+        font-size: 11px !important;
+      }
+      .nav-icon-container {
+        width: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top App Bar -->
+  <header class="app-bar">
+    <h1 id="appBarTitle">Crop Recommendation</h1>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="content-area">
+    <!-- Hero Section -->
+    <div class="recommendation-hero">
+      <div class="leaf-icon-wrapper">
+        <!-- Smooth curved green leaf icon identical to Flutter eco / green leaf -->
+        <svg class="leaf-icon-svg" viewBox="0 0 24 24">
+          <path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 0 0 8 20C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8z"/>
+        </svg>
+      </div>
+      <h2 class="hero-title">Crop Recommendation</h2>
+      <p class="hero-subtitle">Get crop suggestions based on your current location's weather.</p>
+    </div>
+
+    <!-- Action Button -->
+    <div class="button-container">
+      <button class="action-btn" id="locationBtn" onclick="handleGetRecommendations()">
+        <span class="material-symbols-outlined" id="btnIcon">location_on</span>
+        <span id="btnText">Get Recommendations for My Location</span>
+      </button>
+    </div>
+
+    <!-- Dynamic Recommendation Results (Simulated smart agriculture API output) -->
+    <div class="results-container" id="resultsContainer">
+      <div class="results-card">
+        <div class="results-header">
+          <h3>
+            <span class="material-symbols-outlined" style="color: #347c38;">verified</span>
+            Recommended Crops for Your Region
+          </h3>
+          <span style="font-size: 13px; color: #5c705d;" id="locationName">📍 Pune, Maharashtra</span>
+        </div>
+
+        <div class="weather-badges">
+          <div class="badge">
+            <span class="material-symbols-outlined" style="font-size: 18px;">thermostat</span>
+            <span>Temp: 28.4°C</span>
+          </div>
+          <div class="badge">
+            <span class="material-symbols-outlined" style="font-size: 18px;">humidity_mid</span>
+            <span>Humidity: 68%</span>
+          </div>
+          <div class="badge">
+            <span class="material-symbols-outlined" style="font-size: 18px;">rainy</span>
+            <span>Rainfall: 180 mm</span>
+          </div>
+          <div class="badge">
+            <span class="material-symbols-outlined" style="font-size: 18px;">landscape</span>
+            <span>Soil: Black Clayey Loam</span>
+          </div>
+        </div>
+
+        <div class="crops-grid">
+          <div class="crop-item">
+            <div class="crop-name">
+              <span>Soybean (JS 335)</span>
+              <span class="crop-score">96% Match</span>
+            </div>
+            <p class="crop-desc">Optimal soil moisture and high seasonal profitability with low risk of regional oversupply.</p>
+          </div>
+
+          <div class="crop-item">
+            <div class="crop-name">
+              <span>Cotton (Bt-II)</span>
+              <span class="crop-score">92% Match</span>
+            </div>
+            <p class="crop-desc">Suitable for deep black soils and prevailing temperature trends with balanced market demand.</p>
+          </div>
+
+          <div class="crop-item">
+            <div class="crop-name">
+              <span>Pigeon Pea (Tur)</span>
+              <span class="crop-score">89% Match</span>
+            </div>
+            <p class="crop-desc">Excellent drought tolerance and nitrogen-fixing benefits for intercropping rotation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Bottom Navigation Bar (6 Tabs matching UI screenshot) -->
+  <nav class="bottom-nav">
+    <!-- 1. Explore (Tractor Icon) -->
+    <button class="nav-item" onclick="switchTab(this, 'Explore')">
+      <div class="nav-icon-container">
+        <!-- Custom clean tractor SVG -->
+        <svg class="tractor-icon" viewBox="0 0 24 24">
+          <path d="M20 10h-2V7a1 1 0 0 0-1-1H9.83l-1.5-3H5v2h2.17l1 2H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h.18A4.99 4.99 0 0 0 9 20a5 5 0 0 0 4.9-4h2.28a3.99 3.99 0 0 0 7.64-1.22A4.01 4.01 0 0 0 20 10zm-11 8a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm10.82-3.18a2 2 0 1 1-1.64-2.82 2.02 2.02 0 0 1 1.64 2.82zM15 12h-1.18A4.99 4.99 0 0 0 9 10V8h7v4z"/>
+        </svg>
+      </div>
+      <span class="nav-label">Explore</span>
+    </button>
+
+    <!-- 2. Bookings -->
+    <button class="nav-item" onclick="switchTab(this, 'Bookings')">
+      <div class="nav-icon-container">
+        <span class="material-symbols-outlined">calendar_month</span>
+      </div>
+      <span class="nav-label">Bookings</span>
+    </button>
+
+    <!-- 3. Profile -->
+    <button class="nav-item" onclick="switchTab(this, 'Profile')">
+      <div class="nav-icon-container">
+        <span class="material-symbols-outlined">person</span>
+      </div>
+      <span class="nav-label">Profile</span>
+    </button>
+
+    <!-- 4. Disease -->
+    <button class="nav-item" onclick="switchTab(this, 'Disease')">
+      <div class="nav-icon-container">
+        <span class="material-symbols-outlined">local_florist</span>
+      </div>
+      <span class="nav-label">Disease</span>
+    </button>
+
+    <!-- 5. Jobs -->
+    <button class="nav-item" onclick="switchTab(this, 'Jobs')">
+      <div class="nav-icon-container">
+        <span class="material-symbols-outlined">work</span>
+      </div>
+      <span class="nav-label">Jobs</span>
+    </button>
+
+    <!-- 6. Crops (Active Tab in UI) -->
+    <button class="nav-item active" onclick="switchTab(this, 'Crop Recommendation')">
+      <div class="nav-icon-container">
+        <span class="material-symbols-outlined">eco</span>
+      </div>
+      <span class="nav-label">Crops</span>
+    </button>
+  </nav>
+
+  <script>
+    function switchTab(buttonElement, title) {
+      document.querySelectorAll('.nav-item').forEach(item => item.classList.remove('active'));
+      buttonElement.classList.add('active');
+      document.getElementById('appBarTitle').textContent = title;
+
+      const results = document.getElementById('resultsContainer');
+      if (title !== 'Crop Recommendation') {
+        results.style.display = 'none';
+      }
+    }
+
+    function handleGetRecommendations() {
+      const btn = document.getElementById('locationBtn');
+      const btnIcon = document.getElementById('btnIcon');
+      const btnText = document.getElementById('btnText');
+      const resultsContainer = document.getElementById('resultsContainer');
+
+      // Toggle loading animation
+      btnIcon.style.display = 'none';
+      const spinner = document.createElement('div');
+      spinner.className = 'spinner';
+      btn.insertBefore(spinner, btnText);
+      btnText.textContent = 'Fetching weather & soil data...';
+
+      setTimeout(() => {
+        spinner.remove();
+        btnIcon.style.display = 'inline-block';
+        btnText.textContent = 'Get Recommendations for My Location';
+        resultsContainer.style.display = 'block';
+        resultsContainer.scrollIntoView({ behavior: 'smooth' });
+      }, 900);
+    }
+  </script>
+</body>
+</html>

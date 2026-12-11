@@ -1,0 +1,452 @@
+{
+  "version": "1.0",
+  "algorithm": "RandomForestRegressor",
+  "n_estimators": 100,
+  "metrics": {
+    "r2_score": 0.9449,
+    "mae": 0.9937,
+    "rmse": 2.59
+  },
+  "features": {
+    "categorical": [
+      "Crop",
+      "Season",
+      "State"
+    ],
+    "numerical": [
+      "Area",
+      "Annual_Rainfall",
+      "Fertilizer",
+      "Pesticide"
+    ]
+  },
+  "supported_crops": [
+    "Arecanut",
+    "Arhar/Tur",
+    "Bajra",
+    "Banana",
+    "Barley",
+    "Black pepper",
+    "Cardamom",
+    "Cashewnut",
+    "Castor seed",
+    "Coconut",
+    "Coriander",
+    "Cotton(lint)",
+    "Cowpea(Lobia)",
+    "Dry chillies",
+    "Garlic",
+    "Ginger",
+    "Gram",
+    "Groundnut",
+    "Guar seed",
+    "Horse-gram",
+    "Jowar",
+    "Jute",
+    "Khesari",
+    "Linseed",
+    "Maize",
+    "Masoor",
+    "Mesta",
+    "Moong(Green Gram)",
+    "Moth",
+    "Niger seed",
+    "Oilseeds total",
+    "Onion",
+    "Other  Rabi pulses",
+    "Other Cereals",
+    "Other Kharif pulses",
+    "Other Summer Pulses",
+    "Peas & beans (Pulses)",
+    "Potato",
+    "Ragi",
+    "Rapeseed &Mustard",
+    "Rice",
+    "Safflower",
+    "Sannhamp",
+    "Sesamum",
+    "Small millets",
+    "Soyabean",
+    "Sugarcane",
+    "Sunflower",
+    "Sweet potato",
+    "Tapioca",
+    "Tobacco",
+    "Turmeric",
+    "Urad",
+    "Wheat",
+    "other oilseeds"
+  ],
+  "supported_states": [
+    "Andhra Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Bihar",
+    "Chhattisgarh",
+    "Delhi",
+    "Goa",
+    "Gujarat",
+    "Haryana",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Jharkhand",
+    "Karnataka",
+    "Kerala",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Odisha",
+    "Puducherry",
+    "Punjab",
+    "Sikkim",
+    "Tamil Nadu",
+    "Telangana",
+    "Tripura",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "West Bengal"
+  ],
+  "supported_seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Whole Year",
+    "Winter"
+  ],
+  "crop_defaults": {
+    "Arecanut": {
+      "avg_yield_tha": 1.295,
+      "avg_fertilizer_per_ha": 143.04,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1838.8
+    },
+    "Arhar/Tur": {
+      "avg_yield_tha": 0.778,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1179.0
+    },
+    "Bajra": {
+      "avg_yield_tha": 1.034,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1052.8
+    },
+    "Banana": {
+      "avg_yield_tha": 13.732,
+      "avg_fertilizer_per_ha": 133.4,
+      "avg_pesticide_per_ha": 0.26,
+      "optimal_rainfall_mm": 1693.9
+    },
+    "Barley": {
+      "avg_yield_tha": 1.372,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1102.2
+    },
+    "Black pepper": {
+      "avg_yield_tha": 0.517,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1848.4
+    },
+    "Cardamom": {
+      "avg_yield_tha": 0.078,
+      "avg_fertilizer_per_ha": 133.4,
+      "avg_pesticide_per_ha": 0.26,
+      "optimal_rainfall_mm": 1323.3
+    },
+    "Cashewnut": {
+      "avg_yield_tha": 0.465,
+      "avg_fertilizer_per_ha": 150.96,
+      "avg_pesticide_per_ha": 0.29,
+      "optimal_rainfall_mm": 1434.6
+    },
+    "Castor seed": {
+      "avg_yield_tha": 0.59,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1136.9
+    },
+    "Coconut": {
+      "avg_yield_tha": 2.595,
+      "avg_fertilizer_per_ha": 95.17,
+      "avg_pesticide_per_ha": 0.31,
+      "optimal_rainfall_mm": 2644.2
+    },
+    "Coriander": {
+      "avg_yield_tha": 0.482,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1066.6
+    },
+    "Cotton(lint)": {
+      "avg_yield_tha": 1.432,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1220.5
+    },
+    "Cowpea(Lobia)": {
+      "avg_yield_tha": 0.769,
+      "avg_fertilizer_per_ha": 157.44,
+      "avg_pesticide_per_ha": 0.33,
+      "optimal_rainfall_mm": 1238.5
+    },
+    "Dry chillies": {
+      "avg_yield_tha": 1.013,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1235.6
+    },
+    "Garlic": {
+      "avg_yield_tha": 3.457,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1117.8
+    },
+    "Ginger": {
+      "avg_yield_tha": 4.982,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1302.7
+    },
+    "Gram": {
+      "avg_yield_tha": 0.819,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1117.9
+    },
+    "Groundnut": {
+      "avg_yield_tha": 1.195,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1283.1
+    },
+    "Guar seed": {
+      "avg_yield_tha": 0.813,
+      "avg_fertilizer_per_ha": 150.96,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 653.2
+    },
+    "Horse-gram": {
+      "avg_yield_tha": 0.428,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1164.1
+    },
+    "Jowar": {
+      "avg_yield_tha": 0.98,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1057.8
+    },
+    "Jute": {
+      "avg_yield_tha": 8.355,
+      "avg_fertilizer_per_ha": 143.04,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1714.2
+    },
+    "Khesari": {
+      "avg_yield_tha": 0.793,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.26,
+      "optimal_rainfall_mm": 1302.7
+    },
+    "Linseed": {
+      "avg_yield_tha": 0.443,
+      "avg_fertilizer_per_ha": 143.04,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1223.1
+    },
+    "Maize": {
+      "avg_yield_tha": 1.955,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1246.2
+    },
+    "Masoor": {
+      "avg_yield_tha": 0.705,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1250.8
+    },
+    "Mesta": {
+      "avg_yield_tha": 5.217,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1402.7
+    },
+    "Moong(Green Gram)": {
+      "avg_yield_tha": 0.513,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1230.8
+    },
+    "Moth": {
+      "avg_yield_tha": 0.438,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 937.8
+    },
+    "Niger seed": {
+      "avg_yield_tha": 0.36,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1306.0
+    },
+    "Oilseeds total": {
+      "avg_yield_tha": 1.115,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.29,
+      "optimal_rainfall_mm": 2157.7
+    },
+    "Onion": {
+      "avg_yield_tha": 9.241,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1111.7
+    },
+    "Other  Rabi pulses": {
+      "avg_yield_tha": 0.741,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1332.9
+    },
+    "Other Cereals": {
+      "avg_yield_tha": 0.779,
+      "avg_fertilizer_per_ha": 153.25,
+      "avg_pesticide_per_ha": 0.31,
+      "optimal_rainfall_mm": 1287.4
+    },
+    "Other Kharif pulses": {
+      "avg_yield_tha": 0.65,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1319.8
+    },
+    "Other Summer Pulses": {
+      "avg_yield_tha": 0.679,
+      "avg_fertilizer_per_ha": 159.82,
+      "avg_pesticide_per_ha": 0.35,
+      "optimal_rainfall_mm": 1389.4
+    },
+    "Peas & beans (Pulses)": {
+      "avg_yield_tha": 0.934,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1317.2
+    },
+    "Potato": {
+      "avg_yield_tha": 10.167,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1296.8
+    },
+    "Ragi": {
+      "avg_yield_tha": 1.039,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1255.4
+    },
+    "Rapeseed &Mustard": {
+      "avg_yield_tha": 0.738,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1281.1
+    },
+    "Rice": {
+      "avg_yield_tha": 2.204,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1402.7
+    },
+    "Safflower": {
+      "avg_yield_tha": 0.557,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1157.0
+    },
+    "Sannhamp": {
+      "avg_yield_tha": 0.47,
+      "avg_fertilizer_per_ha": 143.04,
+      "avg_pesticide_per_ha": 0.26,
+      "optimal_rainfall_mm": 1136.0
+    },
+    "Sesamum": {
+      "avg_yield_tha": 0.438,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1309.8
+    },
+    "Small millets": {
+      "avg_yield_tha": 0.75,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1288.9
+    },
+    "Soyabean": {
+      "avg_yield_tha": 1.014,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.29,
+      "optimal_rainfall_mm": 1319.8
+    },
+    "Sugarcane": {
+      "avg_yield_tha": 53.044,
+      "avg_fertilizer_per_ha": 143.04,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1329.7
+    },
+    "Sunflower": {
+      "avg_yield_tha": 0.845,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1147.5
+    },
+    "Sweet potato": {
+      "avg_yield_tha": 8.532,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1291.6
+    },
+    "Tapioca": {
+      "avg_yield_tha": 10.848,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1587.7
+    },
+    "Tobacco": {
+      "avg_yield_tha": 1.398,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1205.6
+    },
+    "Turmeric": {
+      "avg_yield_tha": 2.021,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1349.5
+    },
+    "Urad": {
+      "avg_yield_tha": 0.571,
+      "avg_fertilizer_per_ha": 150.8,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1252.6
+    },
+    "Wheat": {
+      "avg_yield_tha": 1.674,
+      "avg_fertilizer_per_ha": 144.49,
+      "avg_pesticide_per_ha": 0.27,
+      "optimal_rainfall_mm": 1246.2
+    },
+    "other oilseeds": {
+      "avg_yield_tha": 0.63,
+      "avg_fertilizer_per_ha": 153.25,
+      "avg_pesticide_per_ha": 0.33,
+      "optimal_rainfall_mm": 1368.2
+    }
+  }
+}

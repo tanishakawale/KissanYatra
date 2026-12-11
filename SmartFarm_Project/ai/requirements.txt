@@ -1,0 +1,12 @@
+fastapi==0.166.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+python-dotenv==1.2.4
+edge-tts==7.4.2
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.9.0
+pillow>=11,<13
+pyarrow>=19,<26
+matplotlib>=3.10,<4
+httpx>=0.28,<1

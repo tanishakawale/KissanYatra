@@ -1,0 +1,398 @@
+=== PAGE 1 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+ Title : Project Registration & Progress Review    FF No. 180                                    
+ 
+ 
+ 
+Department: Computer Engineering 
+ 
+Academic Year: 2026-27 
+Semester : SEM-V Group No. : TY-CS-K-06 
+ 
+Project Title: Integrated Smart Digital Agriculture Platform for Crop Disease Detection, Crop Recommendation, 
+Equipment Rental, and Farmer–Worker Connectivity 
+Project Area: Artificial Intelligence (AI), Machine Learning (ML), Smart Agriculture, Web Application 
+Development, IoT & Precision Agriculture 
+ 
+Group Members Details:                                                                                                                                       
+ 
+Sr. No. 
+Class & 
+Div. 
+Rol
+l 
+No. 
+G.R.No. 
+Name of Student Contact No. Email ID 
+1  CS-K 02 12411942 Sachin Aage  8888509331 Sachin.aage24@vit.edu 
+2 CS-K 71 12414585 Tanisha Kawale 9022591861 tanisha.kawale24@vit.edu 
+3 
+ 
+CS-K 34 12414085 Shriya Ameya Tipnis  9552525891 shriya.tipnis24@vit.edu 
+       4  CS-K 11 12410536 Omraje Shendage. 7057445000  Omraje.shendage24@vit.edu 
+ 
+Name of Internal Guide:  Mrs. Shilpa Katikar.          Contact No.: 9923337012    Email ID: shilpa.katikar@vit.edu 
+ 
+ 
+ 
+ 
+Project approved / Not approved 
+ 
+ 
+ 
+Guide                                     Project Coordinator                                      Head of Department  
+ 
+ 
+ 
+ 
+
+=== PAGE 2 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+Project Synopsis                                           Group No.:  06       Date: 08.08.2026 
+ 
+Project Synopsis 
+1. Introduction: 
+Agriculture plays a vital role in India's economy, yet farmers routinely face critical challenges such as 
+undetected crop diseases, localized labor shortages, restricted access to machinery, unpredictable weather 
+events, and market collapse due to regional crop oversupply. Furthermore, language and literacy barriers often 
+prevent farmers from utilizing modern digital tools, while existing digital solutions address these issues in 
+isolation across fragmented tools. To solve these challenges holistically, this project introduces the Smart 
+Farmer Advisory Platform—a unified, cross-platform mobile app that integrates AI-powered disease detection, 
+a localized equipment and labor marketplace, a multilingual voice and text advisory engine, regional crop 
+planning with oversupply forecasting, and weather-integrated smart alerts into a single accessible dashboard. 
+Built on a robust FastAPI backend, a Flutter cross-platform app, and Supabase—which provides a managed 
+PostgreSQL database, authentication, and file storage in a single service—the platform leverages advanced 
+machine learning models alongside real-time data feeds to deliver accessible, end-to-end guidance and 
+resource management for modern agriculture. 
+2. Project Objective: 
+• Develop a unified digital platform for multiple agricultural services. 
+• Detect crop diseases using AI-based CNN models. 
+• Recommend suitable crops based on location, weather, and soil data. 
+• Reduce manual entry of technical agricultural parameters. 
+• Enable online agricultural equipment rental. 
+• Connect farmers with agricultural workers through a digital platform. 
+• Provide multilingual text and voice-based agricultural guidance. 
+• Improve decision-making and accessibility for farmers. 
+3. System Overview: 
+The proposed system is a responsive, cross -platform smart agriculture app developed using Flutter for the 
+frontend, FastAPI (Python) for backend services and AI/ML tasks, and Supabase for the managed PostgreSQL 
+database, authentication, and file storage. T he application integrates AI and machine learning models for crop 
+disease detection and crop recommendation, while external APIs provide weather data, geocoding, translation, 
+and voice support. Farmers can upload crop images, receive crop recommendations u sing only their location, 
+rent farming equipment, hire workers, and access multilingual agricultural guidance through a single app 
+accessible from any Android or iOS device.  
+ 
+4. How We’re Building It (Tech Stack): 
+• Frontend: Flutter, Dart  
+• Backend: FastAPI (Python REST APIs and AI/ML models)  
+• Database: Supabase (managed PostgreSQL)  
+• Programming Languages: Dart, Python  
+• AI/ML Frameworks: TensorFlow / PyTorch (CNN), Scikit-learn (Random Forest)  
+• Weather API: Open-Meteo API  
+• Geocoding API: Open-Meteo Geocoding API  
+• Soil Data: Regional/Static Soil Dataset  
+
+=== PAGE 3 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+• Translation & Voice Services: Google APIs / AI4Bharat  
+• Authentication & Storage: Supabase Auth (login/authentication), Supabase Storage for images  
+• Communication: REST APIs (HTTP)  
+• Development Tools: VS Code, Postman, Git & GitHub 
+ 
+ 
+5. Special Modules: 
+• AI Crop Disease Detection: Identifies crop diseases from leaf images using CNN models and suggests 
+remedies. 
+• Location-Based Crop Recommendation: Recommends the most suitable crop for a farmer's land by 
+analysing soil nutrients, rainfall, temperature, and humidity using real -time data and machine learning, 
+cross-checked against regional oversupply trends. 
+• Farm Equipment Rental: Allows equipment owners to list machinery and farmers to search, book, and 
+rent equipment. 
+• Farmer–Worker Connectivity: Enables farmers to post jobs and workers to apply for agricultural work. 
+• Multilingual Advisory: Supports text and voice-based agricultural guidance in multiple Indian 
+languages using translation and speech services. 
+ 
+6. Expected Outcomes 
+• A fully functional platform integrating multiple agricultural services. 
+• Accurate AI-based crop disease detection. 
+• Reliable location-based crop recommendations. 
+• Simplified farming decisions through reduced manual input. 
+• Improved access to agricultural equipment. 
+• Better coordination between farmers and workers. 
+• Enhanced accessibility through multilingual text and voice support. 
+• Increased efficiency and productivity for farmers using a single digital platform. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 4 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+ 
+ 
+ 
+ 
+7.Block Diagram 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+8. Future Possibilities:  
+• Integration of IoT Sensors for real-time monitoring of soil moisture, temperature, and nutrient levels.  
+• Satellite and Drone-based Crop Monitoring for early disease detection and field analysis.  
+• Market Price Prediction to help farmers choose profitable crops based on demand and trends.  
+• AI Chatbot with Regional Language Support for instant farming guidance and expert consultation.  
+• Smart Irrigation System that automatically recommends or controls irrigation based on weather 
+forecasts and soil conditions. 
+
+
+=== PAGE 5 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+ 
+9. Environment: 
+The platform promotes environmentally responsible farming by enabling early AI -based detection of crop 
+diseases, which reduces unnecessary and excessive use of pesticides and chemical treatments that would 
+otherwise harm soil health and surrounding ecosystems. The farm equipment rental module reduces the need for 
+every individual farmer to own machinery, lowering the manufacturing footprint and idle -resource wastage 
+associated with duplicate agricultural equipment across a region. Location -based crop recommendations factor 
+in local soil and weather data to encourage crops better suited to the region, reducing over -extraction of 
+groundwater and nutrient depletion caused by mismatched cropping patterns. 
+ 
+10. Sustainability: 
+The platform is designed for long -term viability using a low -cost, cloud-hosted architecture (FastAPI backend 
+with a Supabase-managed PostgreSQL database) that can scale with growing usage without major infrastructure 
+investment. Financial sustainability i s planned through a freemium model, where core advisory and disease -
+detection features remain free for farmers, while equipment owners and service providers pay a small 
+commission on completed rentals. The multilingual, voice-enabled interface supports continued adoption among 
+farmers with limited literacy or smartphone experience, encouraging sustained long-term usage rather than one-
+time engagement. Using open agricultural datasets (e.g., PlantVillage) for AI model training also keeps 
+development sustainable without recurring data-licensing costs. 
+ 
+11. Safety: 
+Farmer and worker data, including contact details, location, and uploaded crop images, is stored securely using 
+hashed credentials and Supabase Auth -based authentication, with role -based access limiting who can view 
+sensitive information. AI-based disease detection results are presented with a confidence score and are clearly 
+labelled as advisory in nature, so farmers are encouraged to confirm high-risk diagnoses with a local agricultural 
+officer before applying chemical treatments, preventing potential har m from an incorrect AI prediction. 
+Equipment listings and worker profiles include verification and rating mechanisms so farmers can assess 
+reliability before engaging in a rental or hiring transaction, reducing the risk of fraud or unsafe equipment use. 
+ 
+12. Ethics: 
+All farmer data, including uploaded crop images and location, remains the property of the farmer and is used 
+only to generate recommendations for that specific farmer; it is never sold or shared with third parties for 
+commercial purposes without explicit consent. The limitations of the AI models, such as detection accuracy for 
+a limited set of common diseases, are clearly disclosed so farmers are not misled into over-relying on automated 
+outputs. The multilingual, voice -enabled interface is built specifical ly to ensure equitable access for farmers 
+regardless of literacy level, gender, or region, avoiding a digital divide where only literate, smartphone-owning 
+farmers would otherwise benefit from the platform. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 6 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+13. Cost: 
+• Cloud Hosting (FastAPI backend, Supabase for database/auth/storage): free -tier during development; 
+approximately ₹1,500–₹3,000/month at moderate production scale. 
+• AI/ML Model Training: no cost, since models are trained using open-source datasets (e.g., PlantVillage) 
+on free GPU resources such as Google Colab or Kaggle. 
+• External APIs: Open -Meteo weather and geocoding APIs are free and open -source; translation/voice 
+APIs (Google/AI4Bharat) are used within free-tier limits. 
+• Development Cost: nil additional cost, as the platform is built entirely using open -source frameworks 
+(Flutter, FastAPI, TensorFlow/PyTorch) as part of academic project work. 
+• Farmer Benefit vs. Cost: even a single correctly detected crop disease or accurate crop recommendation 
+can help prevent estimated yield losses of 15 –30%, meaning the platform's low operating cost is 
+negligible compared to the financial loss it can help farmers avoid. 
+ 
+14. SDG Project Mapping with Explanation: 
+• SDG 1 – No Poverty: Higher yields, reduced crop loss, and additional income opportunities through 
+equipment rental and gig-based labor directly improve farmer household income. 
+• SDG 2 – Zero Hunger: Better crop recommendations and early disease detection improve agricultural 
+productivity and food security. 
+• SDG 8 – Decent Work and Economic Growth: The farmer–worker connectivity module creates a formal, 
+trackable channel for agricultural labor, improving job access and fair engagement for rural workers. 
+• SDG 9 – Industry, Innovation and Infrastructure: The platform brings AI/ML-based digital infrastructure 
+to a traditionally under-digitized agricultural sector. 
+• SDG 12 – Responsible Consumption and Production: The equipment -sharing marketplace reduces 
+redundant machinery purchases and promotes shared, efficient resource use. 
+• SDG 13 – Climate Action: Weather -integrated alerts help farmers adapt planting and harvesting 
+decisions to increasingly unpredictable climate patterns. 
+• SDG 15 – Life on Land: Reduced, need -based pesticide application through accurate disease detection 
+helps protect soil health and local biodiversity. 
+• SDG 17 – Partnerships for the Goals: The platform's architecture, built on REST APIs, open datasets, 
+and integration with weather and translation services, reflects a partnership -based approach to solving 
+agricultural challenges. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+=== PAGE 7 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+Review No.: 1                                                Group No.: 06                                         Date: 08.08.2026 
+ 
+Progress Review Report 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Signature of Guide:  
+ 
+
+=== PAGE 8 ===
+Vishwakarma Institute of Technology         Issue 01 : Rev No. 00 : Dt. 01/08/26 
+ 
+          FF No. 180 
+ 
+ 
+           
+  
+Review No.: 2                                              Group No.: 06                                            Date: 08.08.2026 
+        
+Progress Review Report 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Signature of Guide:  
+ 
+

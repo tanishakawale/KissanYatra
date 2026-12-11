@@ -1,0 +1,210 @@
+{
+  "Apple___Apple_scab": {
+    "name": "Apple Scab",
+    "crop": "Apple"
+  },
+  "Apple___Black_rot": {
+    "name": "Apple Black Rot",
+    "crop": "Apple"
+  },
+  "Apple___Cedar_apple_rust": {
+    "name": "Apple Cedar Apple Rust",
+    "crop": "Apple"
+  },
+  "Apple___healthy": {
+    "name": "Healthy Apple Leaf",
+    "crop": "Apple"
+  },
+  "Blueberry___healthy": {
+    "name": "Healthy Blueberry Leaf",
+    "crop": "Blueberry"
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "name": "Cherry Powdery Mildew",
+    "crop": "Cherry"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "name": "Healthy Cherry Leaf",
+    "crop": "Cherry"
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "name": "Corn Cercospora Leaf Spot",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "name": "Corn Common Rust",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "name": "Corn Northern Leaf Blight",
+    "crop": "Corn"
+  },
+  "Corn_(maize)___healthy": {
+    "name": "Healthy Corn Leaf",
+    "crop": "Corn"
+  },
+  "Grape___Black_rot": {
+    "name": "Grape Black Rot",
+    "crop": "Grape"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "name": "Grape Esca (Black Measles)",
+    "crop": "Grape"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "name": "Grape Leaf Blight",
+    "crop": "Grape"
+  },
+  "Grape___healthy": {
+    "name": "Healthy Grape Leaf",
+    "crop": "Grape"
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "name": "Citrus Greening",
+    "crop": "Orange"
+  },
+  "Peach___Bacterial_spot": {
+    "name": "Peach Bacterial Spot",
+    "crop": "Peach"
+  },
+  "Peach___healthy": {
+    "name": "Healthy Peach Leaf",
+    "crop": "Peach"
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "name": "Bell Pepper Bacterial Spot",
+    "crop": "Bell Pepper"
+  },
+  "Pepper,_bell___healthy": {
+    "name": "Healthy Bell Pepper Leaf",
+    "crop": "Bell Pepper"
+  },
+  "Potato___Early_blight": {
+    "name": "Potato Early Blight",
+    "crop": "Potato"
+  },
+  "Potato___Late_blight": {
+    "name": "Potato Late Blight",
+    "crop": "Potato"
+  },
+  "Potato___healthy": {
+    "name": "Healthy Potato Leaf",
+    "crop": "Potato"
+  },
+  "Raspberry___healthy": {
+    "name": "Healthy Raspberry Leaf",
+    "crop": "Raspberry"
+  },
+  "Soybean___healthy": {
+    "name": "Healthy Soybean Leaf",
+    "crop": "Soybean"
+  },
+  "Squash___Powdery_mildew": {
+    "name": "Squash Powdery Mildew",
+    "crop": "Squash"
+  },
+  "Strawberry___Leaf_scorch": {
+    "name": "Strawberry Leaf Scorch",
+    "crop": "Strawberry"
+  },
+  "Strawberry___healthy": {
+    "name": "Healthy Strawberry Leaf",
+    "crop": "Strawberry"
+  },
+  "Tomato___Bacterial_spot": {
+    "name": "Tomato Bacterial Spot",
+    "crop": "Tomato"
+  },
+  "Tomato___Early_blight": {
+    "name": "Tomato Early Blight",
+    "crop": "Tomato"
+  },
+  "Tomato___Late_blight": {
+    "name": "Tomato Late Blight",
+    "crop": "Tomato"
+  },
+  "Tomato___Leaf_Mold": {
+    "name": "Tomato Leaf Mold",
+    "crop": "Tomato"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "name": "Tomato Septoria Leaf Spot",
+    "crop": "Tomato"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "name": "Tomato Spider Mites",
+    "crop": "Tomato"
+  },
+  "Tomato___Target_Spot": {
+    "name": "Tomato Target Spot",
+    "crop": "Tomato"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "crop": "Tomato"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "name": "Tomato Mosaic Virus",
+    "crop": "Tomato"
+  },
+  "Tomato___healthy": {
+    "name": "Healthy Tomato Leaf",
+    "crop": "Tomato"
+  },
+  "Cotton___Alternaria_Leaf_Spot": {
+    "crop": "Cotton",
+    "name": "Cotton Alternaria Leaf Spot"
+  },
+  "Cotton___Bacterial_Blight": {
+    "crop": "Cotton",
+    "name": "Cotton Bacterial Blight"
+  },
+  "Cotton___Fusarium_Wilt": {
+    "crop": "Cotton",
+    "name": "Cotton Fusarium Wilt"
+  },
+  "Cotton___Healthy_Leaf": {
+    "crop": "Cotton",
+    "name": "Healthy Cotton Leaf"
+  },
+  "Cotton___Verticillium_Wilt": {
+    "crop": "Cotton",
+    "name": "Cotton Verticillium Wilt"
+  },
+  "Rice___Bacterialblight": {
+    "crop": "Rice",
+    "name": "Rice Bacterial Blight"
+  },
+  "Rice___Blast": {
+    "crop": "Rice",
+    "name": "Rice Blast"
+  },
+  "Rice___Brownspot": {
+    "crop": "Rice",
+    "name": "Rice Brown Spot"
+  },
+  "Rice___Tungro": {
+    "crop": "Rice",
+    "name": "Rice Tungro"
+  },
+  "Sugarcane___Healthy": {
+    "crop": "Sugarcane",
+    "name": "Healthy Sugarcane Leaf"
+  },
+  "Sugarcane___Mosaic": {
+    "crop": "Sugarcane",
+    "name": "Sugarcane Mosaic"
+  },
+  "Sugarcane___RedRot": {
+    "crop": "Sugarcane",
+    "name": "Sugarcane Red Rot"
+  },
+  "Sugarcane___Rust": {
+    "crop": "Sugarcane",
+    "name": "Sugarcane Rust"
+  },
+  "Sugarcane___Yellow": {
+    "crop": "Sugarcane",
+    "name": "Sugarcane Yellow Leaf"
+  }
+}

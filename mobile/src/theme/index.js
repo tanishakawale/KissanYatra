@@ -1,0 +1,43 @@
+export const AppTheme = {
+  colors: {
+    primary: '#2E7D32',
+    primaryLight: '#81C784',
+    primaryDark: '#1B5E20',
+    accent: '#F4B400',
+    background: '#F3FAF1',
+    surface: '#FFFFFF',
+    textDark: '#203125',
+    textMuted: '#667085',
+    border: '#E0E7DE',
+    error: '#D32F2F',
+    errorBg: '#FFEBEE',
+    success: '#2E7D32',
+    successBg: '#E8F5E9',
+    infoBg: '#E3F2FD',
+    chipBg: '#E8F5E9',
+  },
+  roundness: {
+    xs: 4,
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 24,
+    round: 9999,
+  },
+  shadows: {
+    card: {
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.08,
+      shadowRadius: 6,
+      elevation: 3,
+    },
+    button: {
+      shadowColor: '#2E7D32',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.2,
+      shadowRadius: 4,
+      elevation: 2,
+    },
+  },
+};

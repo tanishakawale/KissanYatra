@@ -1,0 +1,24 @@
+{
+  "scope": "Saved model on original random holdout. Refit uses only earlier years for chronological comparison.",
+  "random_holdout_rows": 3866,
+  "saved_random_forest": {
+    "mae": 0.9937346692852634,
+    "rmse": 2.5900186397204497,
+    "r2": 0.9448536068850305
+  },
+  "chronological_test_years": [
+    2016,
+    2020
+  ],
+  "chronological_test_rows": 4198,
+  "refit_random_forest": {
+    "mae": 1.1985024775815303,
+    "rmse": 3.299108411525536,
+    "r2": 0.9088013146673374
+  },
+  "historical_crop_median": {
+    "mae": 1.962896924107075,
+    "rmse": 5.861814894661942,
+    "r2": 0.7120881077243514
+  }
+}
